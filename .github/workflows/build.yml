@@ -13,7 +13,7 @@ env:
   FILE_NAME: ${{ vars.FILE_NAME == '' && 'AoTPatcher' || vars.FILE_NAME }}
   FILELIST_URL: ${{ vars.FILELIST_URL == '' && format('https://github.com/{0}/releases/latest/download/', github.repository) || vars.FILELIST_URL }}
   PATCHER_URL: ${{ vars.PATCHER_URL == '' && format('https://github.com/{0}/releases/latest/download/', github.repository) || vars.PATCHER_URL }}
-  STORAGE_URL: ${{ vars.STORAGE_URL == '' && format('https://raw.githubusercontent.com/{0}/master/rof/', github.repository) || vars.STORAGE_URL }}
+  STORAGE_URL: ${{ vars.STORAGE_URL == '' && format('https://raw.githubusercontent.com/{0}/{1}/rof/', github.repository, github.sha) || vars.STORAGE_URL }}
 
 jobs:
   build:

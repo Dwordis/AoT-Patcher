@@ -389,8 +389,17 @@ namespace EQEmu_Patcher
 
         private void btnCheck_Click(object sender, EventArgs e)
         {
-            if (isLoading && !isPendingPatch)
+            if (isLoading)
             {
+                if (isPendingPatch)
+                {
+                    // "Cancel" pressed while still checking for updates: abort the queued patch, don't start one.
+                    isPendingPatch = false;
+                    pendingPatchTimer.Enabled = false;
+                    StatusLibrary.Log("Patching cancelled.");
+                    btnCheck.Text = "Patch";
+                    return;
+                }
                 isPendingPatch = true;
                 pendingPatchTimer.Enabled = true;
                 StatusLibrary.Log("Checking for updates...");
@@ -436,22 +445,29 @@ namespace EQEmu_Patcher
             isPatching = true;
             Task.Run(async () =>
             {
+                bool success = false;
                 try
                 {
-                    await AsyncPatch();
+                    success = await AsyncPatch();
                 } catch (Exception e)
                 {
                     StatusLibrary.Log($"Exception during patch: {e.Message}");
                 }
+                bool wasCancelled = isPatchCancelled;
                 StatusLibrary.SetPatchState(false);
                 isPatching = false;
                 isPatchCancelled = false;
                 cts.Cancel();
-                if (isAutoPlay) PlayGame();
+                // Only launch the game after a fully successful patch, and do it on the UI thread.
+                if (success && !wasCancelled && isAutoPlay)
+                {
+                    BeginInvoke((MethodInvoker)PlayGame);
+                }
             });
         }
 
-        private async Task AsyncPatch()
+        // Returns true only if every file was verified/downloaded and deletes completed.
+        private async Task<bool> AsyncPatch()
         {
             Stopwatch start = Stopwatch.StartNew();
             StatusLibrary.Log($"Patching with patcher version {version}...");
@@ -509,7 +525,7 @@ namespace EQEmu_Patcher
                 {
                     Console.WriteLine("cancelled while downloading");
                     StatusLibrary.Log("Patching cancelled.");
-                    return;
+                    return false;
                 }
 
                 StatusLibrary.SetProgress((int)(currentBytes / totalBytes * 10000));
@@ -535,16 +551,41 @@ namespace EQEmu_Patcher
 
                 string url = filelist.downloadprefix + entry.name.Replace("\\", "/");
 
-                string resp = await DownloadFile(cts, url, entry.name);
+                // Download to a temp file first so a failed/cancelled download never leaves a truncated game file.
+                string tmpName = entry.name + ".patchtmp";
+                string tmpPath = path + ".patchtmp";
+                string resp = await DownloadFile(cts, url, tmpName);
                 if (resp != "")
                 {
-                    if (resp == "404")
+                    TryDelete(tmpPath);
+                    if (isPatchCancelled)
                     {
-                        StatusLibrary.Log($"Failed to download {entry.name} ({generateSize(entry.size)}) from {url}, 404 error (website may be down?)");
-                        return;
+                        StatusLibrary.Log("Patching cancelled.");
+                        return false;
                     }
                     StatusLibrary.Log($"Failed to download {entry.name} ({generateSize(entry.size)}) from {url}: {resp}");
-                    return;
+                    return false;
+                }
+
+                // Verify what we got matches the filelist before replacing the real file.
+                var downloadedMd5 = UtilityLibrary.GetMD5(tmpPath);
+                if (downloadedMd5.ToUpper() != entry.md5.ToUpper())
+                {
+                    TryDelete(tmpPath);
+                    StatusLibrary.Log($"Downloaded {entry.name} but its checksum didn't match (expected {entry.md5}, got {downloadedMd5}). The patch server may still be updating; try again in a few minutes.");
+                    return false;
+                }
+
+                try
+                {
+                    if (File.Exists(path)) File.Delete(path);
+                    File.Move(tmpPath, path);
+                }
+                catch (Exception ex)
+                {
+                    TryDelete(tmpPath);
+                    StatusLibrary.Log($"Couldn't replace {entry.name} ({ex.Message}). Close EverQuest if it's running and try again.");
+                    return false;
                 }
                 StatusLibrary.Log($"{entry.name} ({generateSize(entry.size)})");
 
@@ -561,7 +602,7 @@ namespace EQEmu_Patcher
                     {
                         Console.WriteLine("cancellled while deleting");
                         StatusLibrary.Log("Patching cancelled.");
-                        return;
+                        return false;
                     }
                     if (!UtilityLibrary.IsPathChild(path))
                     {
@@ -577,6 +618,11 @@ namespace EQEmu_Patcher
             }
 
             StatusLibrary.SetProgress(10000);
+
+            // Every file now matches this filelist, so record it as patched even if nothing needed downloading.
+            IniLibrary.instance.LastPatchedVersion = filelist.version;
+            IniLibrary.Save();
+
             if (patchedBytes == 0)
             {
                 string version = filelist.version;
@@ -586,14 +632,18 @@ namespace EQEmu_Patcher
                 }
 
                 StatusLibrary.Log($"Up to date with patch {version}.");
-                return;
+                return true;
             }
 
             string elapsed = start.Elapsed.ToString("ss\\.ff");
             StatusLibrary.Log($"Complete! Patched {generateSize(patchedBytes)} in {elapsed} seconds. Press Play to begin.");
-            IniLibrary.instance.LastPatchedVersion = filelist.version;
-            IniLibrary.Save();
-            return;
+            return true;
+        }
+
+        private static void TryDelete(string path)
+        {
+            try { if (File.Exists(path)) File.Delete(path); }
+            catch (Exception ex) { Console.WriteLine($"Failed to delete {path}: {ex.Message}"); }
         }
 
         private void chkAutoPlay_CheckedChanged(object sender, EventArgs e)
