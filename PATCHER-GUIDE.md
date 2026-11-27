@@ -43,6 +43,13 @@ git push                           # Actions builds + releases (~3-5 min)
 2. Add the filename to `rof\delete.txt` (e.g. `oldzone_chr.s3d`). Never list stock files you didn't ship.
 3. Commit & push.
 
+## When the patcher exe gets rebuilt
+`AoTPatcher.exe` is only rebuilt when something under `EQEmu Patcher/` changed since the last release.
+Patch-file-only pushes reuse the previous release's exe byte-for-byte, so players don't self-update and
+Windows Defender doesn't see a new unknown file (each new build may need a fresh Microsoft false-positive
+submission). If you change repo Variables like `SERVER_NAME`, force a rebuild:
+**Actions → Build and Release → Run workflow → tick "force_rebuild"**.
+
 ## Limits / gotchas
 - GitHub rejects files > 100 MB (script warns at 50 MB). Total repo should stay under ~1 GB; history keeps
   every old version of every file, so very frequent huge-file updates add up.

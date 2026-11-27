@@ -5,6 +5,12 @@ on:
     branches: [ "master" ]
   pull_request:
     branches: [ "master" ]
+  workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: "Rebuild AoTPatcher.exe even if the patcher source didn't change (e.g. after changing SERVER_NAME/URL variables)"
+        type: boolean
+        default: false
 
 env:
   VERSION: 1.0.6
@@ -14,6 +20,7 @@ env:
   FILELIST_URL: ${{ vars.FILELIST_URL == '' && format('https://github.com/{0}/releases/latest/download/', github.repository) || vars.FILELIST_URL }}
   PATCHER_URL: ${{ vars.PATCHER_URL == '' && format('https://github.com/{0}/releases/latest/download/', github.repository) || vars.PATCHER_URL }}
   STORAGE_URL: ${{ vars.STORAGE_URL == '' && format('https://raw.githubusercontent.com/{0}/{1}/rof/', github.repository, github.sha) || vars.STORAGE_URL }}
+  EXE_DIR: EQEmu Patcher/EQEmu Patcher/bin/Release
 
 jobs:
   build:
@@ -22,25 +29,72 @@ jobs:
     steps:
     - name: Checkout
       uses: actions/checkout@v3
+      with:
+        fetch-depth: 0   # need history + tags to compare against the last release
+
+    # Only rebuild the exe when the patcher source changed. Every rebuild produces a new,
+    # unknown-to-Defender hash and makes every player self-update, so patch-file-only
+    # pushes reuse the previous release's exe byte-for-byte.
+    - name: Decide whether to rebuild the patcher
+      id: decide
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        $rebuild = 'true'
+        $reason  = 'no previous release found'
+        $tag = gh release view --repo "${{ github.repository }}" --json tagName --jq .tagName 2>$null
+        if ($LASTEXITCODE -eq 0 -and $tag) {
+          git rev-parse -q --verify "refs/tags/$tag" | Out-Null
+          if ($LASTEXITCODE -ne 0) {
+            $reason = "tag $tag not found in checkout"
+          } else {
+            git diff --quiet "$tag" HEAD -- "EQEmu Patcher"
+            if ($LASTEXITCODE -eq 0) { $rebuild = 'false'; $reason = "patcher source unchanged since $tag" }
+            else                     { $reason = "patcher source changed since $tag" }
+          }
+        }
+        if ('${{ github.event.inputs.force_rebuild }}' -eq 'true') { $rebuild = 'true'; $reason = 'forced by workflow_dispatch' }
+        Write-Host "Rebuild patcher: $rebuild ($reason)"
+        "rebuild=$rebuild" >> $env:GITHUB_OUTPUT
+        "prev_tag=$tag"    >> $env:GITHUB_OUTPUT
+        exit 0
 
     - name: Add MSBuild to PATH
+      if: steps.decide.outputs.rebuild == 'true'
       uses: microsoft/setup-msbuild@v1.1.3
 
     - name: Restore NuGet packages
+      if: steps.decide.outputs.rebuild == 'true'
       working-directory: ${{env.GITHUB_WORKSPACE}}
       run: cd "EQEmu Patcher" && nuget restore "EQEmu Patcher.sln"
 
     - name: Build
+      if: steps.decide.outputs.rebuild == 'true'
       working-directory: ${{env.GITHUB_WORKSPACE}}
       run: |
         cd "EQEmu Patcher" && msbuild /m /p:Configuration=${{env.BUILD_CONFIGURATION}} /p:VERSION="${{ env.VERSION }}.${{ github.run_number }}" /p:FILELIST_URL=${{env.FILELIST_URL}} /p:SERVER_NAME="${{env.SERVER_NAME}}" /p:FILE_NAME="${{env.FILE_NAME}}" "EQEmu Patcher.sln"
+
+    - name: Reuse previous patcher exe
+      if: steps.decide.outputs.rebuild == 'false'
+      shell: pwsh
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        New-Item -ItemType Directory -Force "${{ env.EXE_DIR }}" | Out-Null
+        gh release download "${{ steps.decide.outputs.prev_tag }}" --repo "${{ github.repository }}" --pattern "${{ env.FILE_NAME }}.exe" --dir "${{ env.EXE_DIR }}"
+        if ($LASTEXITCODE -ne 0) { throw "Could not download ${{ env.FILE_NAME }}.exe from release ${{ steps.decide.outputs.prev_tag }}. Re-run with force_rebuild." }
+        if ("${{ env.FILE_NAME }}" -ne "eqemupatcher") {
+          Move-Item "${{ env.EXE_DIR }}/${{ env.FILE_NAME }}.exe" "${{ env.EXE_DIR }}/eqemupatcher.exe" -Force
+        }
+        Write-Host "Reused ${{ env.FILE_NAME }}.exe from ${{ steps.decide.outputs.prev_tag }}:" (Get-FileHash "${{ env.EXE_DIR }}/eqemupatcher.exe" -Algorithm MD5).Hash
 
     - name: Generate filelist
       run: |
         cd "rof"
         curl.exe -sSfL -o filelistbuilder-win-x64.exe https://github.com/xackery/filelistbuilder/releases/latest/download/filelistbuilder-win-x64.exe
-        .\filelistbuilder-win-x64.exe "rof" "${{env.STORAGE_URL}}" "../EQEmu Patcher/EQEmu Patcher/bin/Release/eqemupatcher.exe"
-        move "../EQEmu Patcher/EQEmu Patcher/bin/Release/eqemupatcher.exe" "../EQEmu Patcher/EQEmu Patcher/bin/Release/${{env.FILE_NAME}}.exe"
+        .\filelistbuilder-win-x64.exe "rof" "${{env.STORAGE_URL}}" "../${{env.EXE_DIR}}/eqemupatcher.exe"
+        move "../${{env.EXE_DIR}}/eqemupatcher.exe" "../${{env.EXE_DIR}}/${{env.FILE_NAME}}.exe"
         move eqemupatcher-hash.txt ${{env.FILE_NAME}}-hash.txt
 
     - name: Release
@@ -52,6 +106,6 @@ jobs:
         prerelease: false
         title: "${{ env.VERSION }}.${{ github.run_number }}"
         files: |
-          EQEmu Patcher/EQEmu Patcher/bin/Release/${{env.FILE_NAME}}.exe
+          ${{env.EXE_DIR}}/${{env.FILE_NAME}}.exe
           rof/filelist_rof.yml
           rof/${{env.FILE_NAME}}-hash.txt
