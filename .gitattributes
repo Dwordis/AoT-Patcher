@@ -71,3 +71,9 @@
 *.PDF   diff=astextplain
 *.rtf   diff=astextplain
 *.RTF   diff=astextplain
+
+# AoT: never touch line endings of anything served to players (MD5s must match byte-for-byte)
+rof/** -text
+*.wav binary
+*.emt binary
+*.bin binary

@@ -1,0 +1,2936 @@
+[Mon Jul 04 16:46:36 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 05 11:56:28 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 07 00:44:31 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 08 13:28:57 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:09:12 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:11:32 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:18:46 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:19:01 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:37:43 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:37:55 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:42:33 2016]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:42:41 2016]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 10:47:49 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 22:24:56 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 09 22:33:11 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 10 14:46:08 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 10 15:21:21 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 10 16:08:13 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 10 16:17:46 2016]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 10 16:21:12 2016]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 10 16:52:16 2016]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 10 18:19:29 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 10 18:54:46 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 11 01:51:07 2016]00001:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Mon Jul 11 01:57:03 2016]00002:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Tue Jul 12 00:44:59 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 12 00:47:29 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 12 01:09:54 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 12 04:33:20 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 12 04:36:58 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 13 00:04:16 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 13 15:24:24 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 13 20:05:37 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 16 16:16:53 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 16 16:41:54 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 17 13:33:49 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 18 00:49:02 2016]00001:ResourceManager::CreateTexture(): unable to load "Di_fp_ext_window_grid_10n.dds" (not found)
+
+[Wed Jul 20 16:28:05 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 20 20:40:07 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 27 01:23:23 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Aug 10 19:22:34 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 21 15:04:51 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Aug 24 19:48:15 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 25 18:10:08 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 11:30:21 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 17:51:28 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 17:51:50 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 17:53:48 2016]00002:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Sat Aug 27 17:57:00 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 17:57:34 2016]00001:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Sat Aug 27 17:59:39 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 18:00:16 2016]00003:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Sat Aug 27 18:00:39 2016]00004:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Sat Aug 27 18:02:01 2016]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 18:02:37 2016]00006:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Sat Aug 27 18:03:40 2016]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 18:08:41 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 18:11:41 2016]00001:ResourceManager::CreateTexture(): unable to load "coverage_lite.dds" (not found)
+
+[Sat Aug 27 18:11:45 2016]00002:ResourceManager::CreateTexture(): unable to load "SB_rock01_10n.dds" (not found)
+
+[Sat Aug 27 18:15:52 2016]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 23:34:55 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 27 23:40:10 2016]00001:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Tue Aug 30 21:27:07 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Aug 31 21:17:30 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 01 15:54:00 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 01 16:35:18 2016]00001:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Thu Sep 01 17:49:03 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 01 17:49:15 2016]00001:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Thu Sep 01 18:03:06 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 01 18:24:34 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 01 19:09:29 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 01 19:15:36 2016]00001:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Thu Sep 01 22:47:07 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 02 16:55:04 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 02 16:55:20 2016]00001:ResourceManager::CreateTexture(): unable to load "coverage_lite.dds" (not found)
+
+[Fri Sep 02 16:55:34 2016]00002:ResourceManager::CreateTexture(): unable to load "SB_rock01_10n.dds" (not found)
+
+[Fri Sep 02 17:13:14 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 02 17:15:56 2016]00001:ResourceManager::CreateTexture(): unable to load "coverage_lite.dds" (not found)
+
+[Fri Sep 02 17:16:06 2016]00002:ResourceManager::CreateTexture(): unable to load "SB_rock01_10n.dds" (not found)
+
+[Fri Sep 02 17:34:58 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 02 17:35:13 2016]00001:ResourceManager::CreateTexture(): unable to load "coverage_lite.dds" (not found)
+
+[Fri Sep 02 17:35:23 2016]00002:ResourceManager::CreateTexture(): unable to load "SB_rock01_10n.dds" (not found)
+
+[Fri Sep 02 18:03:36 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 02 19:05:48 2016]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 02 19:22:52 2016]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 02 19:29:08 2016]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 03 13:26:46 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 03 13:39:48 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 03 13:40:56 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 03 13:47:39 2016]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 04 12:44:20 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 04 16:25:34 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 04 16:40:02 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 04 16:46:28 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 04 16:52:34 2016]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 04 17:15:53 2016]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 05 18:57:34 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 06 17:47:49 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 06 18:01:40 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 06 19:11:52 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 08 16:20:46 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 08 18:17:20 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 08 18:22:14 2016]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 08 18:26:29 2016]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 08 18:31:36 2016]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 08 20:59:15 2016]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 11 12:30:41 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 11 12:32:08 2016]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Sep 14 15:33:31 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Sep 14 20:16:53 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Sep 14 20:19:56 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Sep 14 20:32:57 2016]00001:ResourceManager::CreateTexture(): unable to load "resources\sky\Backdrop-KaranaDay.dds" (not found)
+
+[Wed Sep 14 20:41:12 2016]00002:ResourceManager::CreateTexture(): unable to load "resources\sky\Backdrop-KaranaDusk.dds" (not found)
+
+[Wed Sep 14 20:48:25 2016]00003:ResourceManager::CreateTexture(): unable to load "resources\sky\Backdrop-KaranaNight.dds" (not found)
+
+[Thu Sep 15 12:34:13 2016]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:30:57 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:34:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:36:41 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:38:59 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:41:01 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:41:34 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:53:01 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:53:57 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:56:08 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 20:57:16 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:01:51 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:04:40 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:13:45 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:24:06 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:25:00 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:26:22 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:31:11 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:33:38 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:34:17 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:37:12 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:38:10 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:39:31 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:40:47 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:42:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:43:36 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:47:18 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:51:54 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 21:53:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:03:29 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:04:11 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:18:19 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:20:32 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:21:29 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:24:59 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:28:40 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:29:52 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:31:18 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:32:07 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:34:18 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:35:02 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:36:23 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:38:16 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 22:46:57 2021]00001:ResourceManager::CreateTexture(): unable to load "Di_fp_ext_window_grid_10n.dds" (not found)
+
+[Mon Jan 18 22:58:08 2021]00002:ResourceManager::CreateTexture(): unable to load "Di_fp_ext_window_grid_10n.dds" (not found)
+
+[Mon Jan 18 22:59:06 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jan 18 23:00:41 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:23:13 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:24:15 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:25:46 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:35:22 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:36:11 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:36:48 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:46:07 2021]00001:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Tue Jan 19 00:46:29 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:46:57 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:47:00 2021]00004:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Tue Jan 19 00:51:17 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 00:58:11 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:01:02 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:04:08 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:05:37 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:20:15 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:21:48 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:26:11 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:28:37 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:30:31 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:32:45 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:33:19 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:43:16 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 01:44:27 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:01:06 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:03:40 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:04:45 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:06:02 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:06:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:09:19 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:10:41 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:23:20 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:24:11 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:27:22 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:32:48 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:46:08 2021]00002:ResourceManager::CreateTexture(): unable to load "coveragem.dds" (not found)
+
+[Tue Jan 19 02:46:54 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:48:59 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:50:36 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:57:36 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jan 19 02:59:00 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 16:04:32 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 16:55:10 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 17:19:22 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 18:18:31 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 18:31:48 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 18:43:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:21:07 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:21:41 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:24:05 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:24:05 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:30:51 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:30:58 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:32:15 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:35:31 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:36:26 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:38:25 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:38:28 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 12 20:45:57 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 00:47:58 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 00:59:38 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:03:30 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:04:54 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:07:15 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:08:45 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:14:53 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:14:57 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:14:59 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:20:50 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:20:54 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:23:44 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:27:11 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:32:58 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:58:47 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 01:59:47 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 02:02:28 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 02:12:36 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 02:13:28 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 14:06:22 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 14:08:43 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 14:11:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 14:11:07 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 14:13:27 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 14:13:30 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 14:19:19 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 14:20:06 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 15:13:51 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 15:19:53 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 15:24:45 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 15:28:22 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 15:32:12 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 15:58:10 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 15:58:56 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 16:12:28 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 16:24:32 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 20:50:34 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:09:11 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:12:44 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:12:57 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:14:58 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:15:06 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:17:48 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:17:51 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:34:26 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:35:11 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:41:54 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:42:47 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:56:38 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 21:56:51 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:01:10 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:03:16 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:03:28 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:08:29 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:10:07 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:10:10 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:11:50 2021]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:11:52 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:14:44 2021]00011:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:14:52 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:15:19 2021]00012:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 22:51:50 2021]00013:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 13 23:56:45 2021]00014:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 00:27:00 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 00:56:30 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 01:53:57 2021]00015:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 02:01:31 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 02:45:16 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 02:48:37 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 02:48:39 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 02:52:43 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 02:54:40 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 02:55:14 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 12:27:28 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 13:28:48 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 16:00:41 2021]00000:ResourceManager::LoadTexture(): unable to load ".\Resources\loadscreen.jpg"  D3DX error: 8876086c 
+
+[Wed Jul 14 16:01:36 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 16:04:16 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 19:24:23 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 19:59:00 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 20:49:21 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 14 22:10:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 00:27:26 2021]00000:ResourceManager::LoadTexture(): unable to load ".\Resources\loadscreen.jpg"  D3DX error: 8876086c 
+
+[Thu Jul 15 11:51:37 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 11:59:57 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 12:05:36 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 13:25:05 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 16:18:07 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 17:06:07 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 17:41:12 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 17:43:20 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:03:06 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:15:54 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:18:12 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:18:26 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:23:30 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:23:30 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:34:15 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:34:29 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:50:25 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 19:58:47 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 20:49:25 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 22:48:38 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 23:01:24 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 23:35:24 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 15 23:41:23 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 01:06:32 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 01:24:00 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 05:14:44 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 05:21:17 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 14:35:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 16:21:14 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 16:27:36 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 16:39:54 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 16:54:59 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 16:57:20 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 16:58:51 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 17:00:45 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 17:01:02 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 17:04:05 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 17:04:49 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 18:50:00 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 18:51:36 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 18:52:40 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 18:55:33 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 16 21:38:49 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 00:11:34 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 02:50:35 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 14:22:39 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 14:54:39 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 15:22:03 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 16:00:23 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 16:07:03 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 16:13:43 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 16:35:17 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 16:38:03 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 17:33:26 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 17:33:31 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 18:09:50 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 18:12:31 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 19:12:39 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 19:31:38 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 21:02:44 2021]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 21:36:29 2021]00011:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 21:38:30 2021]00012:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 21:38:52 2021]00013:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 21:42:45 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 21:58:33 2021]00014:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 17 22:04:13 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 12:42:07 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 12:50:47 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 13:12:08 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 13:16:41 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 13:30:59 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 13:34:57 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 14:46:05 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 14:50:14 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 14:53:25 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 14:53:33 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 15:22:47 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 15:24:16 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 16:59:03 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 17:13:21 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 17:13:36 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 18:36:14 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 18:42:51 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 21:57:15 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 22:57:19 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 23:02:01 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 18 23:19:19 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 00:30:35 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 01:25:19 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 01:25:45 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 01:30:06 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 01:56:44 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 01:58:56 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 01:59:31 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 02:18:37 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 02:19:27 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 02:21:19 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 02:23:48 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 02:32:05 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 02:37:18 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 13:02:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 13:46:59 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 13:47:27 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 13:57:39 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 14:11:35 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 14:23:27 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 14:44:00 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:08:51 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:12:37 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:14:21 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:16:16 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:21:19 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:23:55 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:26:32 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:54:37 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 15:55:07 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 19:26:14 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 19:40:17 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 20:00:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 20:05:44 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 20:12:48 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 20:31:27 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 20:31:33 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 21:01:07 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 21:24:34 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 21:24:50 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 21:45:04 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 23:13:27 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 23:17:14 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 19 23:20:55 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 00:37:39 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 01:00:30 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 01:34:24 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 01:35:00 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 01:42:50 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 01:43:36 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 02:43:42 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 02:45:03 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 13:29:38 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 13:32:58 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 13:33:56 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 13:53:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 14:00:12 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 16:44:59 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 16:51:13 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 17:23:52 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 17:24:36 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 19:06:26 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 19:06:58 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 19:50:18 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 19:51:34 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 20:12:05 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 20:12:05 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 20:36:24 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 20:37:59 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 20:41:52 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 21:57:18 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 22:04:17 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 22:09:17 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 22:21:00 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 22:23:47 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 22:25:39 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 22:28:12 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 22:46:04 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 23:00:04 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 23:08:00 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 23:10:50 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 23:14:40 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 23:16:59 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 20 23:55:31 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 00:09:15 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 00:11:03 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 00:12:35 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 00:14:36 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 00:25:02 2021]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 00:39:02 2021]00011:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 00:59:54 2021]00012:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:19:18 2021]00013:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:25:37 2021]00014:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:27:35 2021]00015:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:35:25 2021]00016:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:36:22 2021]00017:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:41:44 2021]00018:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:48:17 2021]00019:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:54:03 2021]00020:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 01:58:53 2021]00021:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 02:17:28 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 02:18:42 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 02:26:51 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 02:29:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 16:38:08 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 18:25:46 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 19:06:12 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 20:44:17 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 21:57:05 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 22:10:14 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 22:26:19 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 21 22:27:06 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 22 11:50:47 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 22 11:56:10 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 23 15:20:59 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 23 15:43:56 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 24 17:23:42 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 24 17:44:30 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 24 21:08:46 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 25 01:47:27 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 25 17:48:14 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Jul 25 17:56:02 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Jul 26 14:37:53 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 12:50:32 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 12:54:09 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 13:18:21 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 13:57:04 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 14:02:21 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 14:33:49 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 14:55:19 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:06:41 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:06:43 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:44:18 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:44:30 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:48:28 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:52:18 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:55:31 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:55:33 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 15:57:13 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 16:12:59 2021]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 16:13:06 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 16:33:13 2021]00011:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 16:33:15 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 18:54:04 2021]00012:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Jul 27 18:54:07 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 01:44:36 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 01:44:49 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 01:46:33 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 01:49:22 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 01:50:59 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 01:51:02 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 01:55:37 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 01:55:40 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:04:46 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:04:50 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:08:26 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:13:29 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:13:30 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:16:38 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:18:46 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:20:29 2021]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:20:50 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 02:26:12 2021]00011:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 15:24:24 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jul 28 15:42:38 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 29 00:31:30 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 29 00:33:52 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 29 11:30:10 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 29 12:17:33 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 29 14:46:35 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 29 14:50:47 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 29 19:45:46 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jul 29 23:09:33 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 30 15:33:52 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jul 30 15:57:42 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 11:48:15 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:00:14 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:10:05 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:11:34 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:14:56 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:16:51 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:17:58 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:19:01 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:21:32 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:22:49 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:32:53 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:36:15 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:37:52 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:39:24 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:41:02 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:43:04 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jul 31 12:44:11 2021]00001:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Sat Jul 31 12:44:12 2021]00002:ResourceManager::CreateTexture(): unable to load "Di_lv_mtn_rock.dds" (not found)
+
+[Sat Jul 31 12:44:12 2021]00003:ResourceManager::CreateTexture(): unable to load "HP_Entrance_ov_tile.dds" (not found)
+
+[Sat Jul 31 12:44:12 2021]00004:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_c03.dds" (not found)
+
+[Sat Jul 31 12:44:12 2021]00005:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_n01.dds" (not found)
+
+[Sat Jul 31 12:44:12 2021]00006:ResourceManager::CreateTexture(): unable to load "ew_lantern2_japn_grdn_c.dds" (not found)
+
+[Sat Jul 31 12:44:12 2021]00007:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_stone_n2.dds" (not found)
+
+[Sat Jul 31 12:44:12 2021]00008:ResourceManager::CreateTexture(): unable to load "ew_weapons_metal_light_C.dds" (not found)
+
+[Sat Jul 31 12:44:12 2021]00009:ResourceManager::CreateTexture(): unable to load "Di_fp_ext_window_grid_10n.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00010:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00011:ResourceManager::CreateTexture(): unable to load "Di_lv_mtn_rock.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00012:ResourceManager::CreateTexture(): unable to load "HP_Entrance_ov_tile.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00013:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_c03.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00014:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_n01.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00015:ResourceManager::CreateTexture(): unable to load "ew_lantern2_japn_grdn_c.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00016:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_stone_n2.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00017:ResourceManager::CreateTexture(): unable to load "ew_weapons_metal_light_C.dds" (not found)
+
+[Sat Jul 31 12:45:45 2021]00018:ResourceManager::CreateTexture(): unable to load "Di_fp_ext_window_grid_10n.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00019:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00020:ResourceManager::CreateTexture(): unable to load "Di_lv_mtn_rock.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00021:ResourceManager::CreateTexture(): unable to load "HP_Entrance_ov_tile.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00022:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_c03.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00023:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_n01.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00024:ResourceManager::CreateTexture(): unable to load "ew_lantern2_japn_grdn_c.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00025:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_stone_n2.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00026:ResourceManager::CreateTexture(): unable to load "ew_weapons_metal_light_C.dds" (not found)
+
+[Sat Jul 31 12:51:17 2021]00027:ResourceManager::CreateTexture(): unable to load "Di_fp_ext_window_grid_10n.dds" (not found)
+
+[Sat Jul 31 13:17:14 2021]00028:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Sat Jul 31 13:17:14 2021]00029:ResourceManager::CreateTexture(): unable to load "Di_lv_mtn_rock.dds" (not found)
+
+[Sat Jul 31 13:17:14 2021]00030:ResourceManager::CreateTexture(): unable to load "HP_Entrance_ov_tile.dds" (not found)
+
+[Sat Jul 31 13:17:14 2021]00031:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_c03.dds" (not found)
+
+[Sat Jul 31 13:17:14 2021]00032:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_n01.dds" (not found)
+
+[Sat Jul 31 13:17:14 2021]00033:ResourceManager::CreateTexture(): unable to load "ew_lantern2_japn_grdn_c.dds" (not found)
+
+[Sat Jul 31 13:17:14 2021]00034:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_stone_n2.dds" (not found)
+
+[Sat Jul 31 13:17:15 2021]00035:ResourceManager::CreateTexture(): unable to load "ew_weapons_metal_light_C.dds" (not found)
+
+[Sat Jul 31 13:17:15 2021]00036:ResourceManager::CreateTexture(): unable to load "Di_fp_ext_window_grid_10n.dds" (not found)
+
+[Sat Jul 31 13:29:08 2021]00037:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 01 00:21:27 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 01 00:29:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 01 00:33:11 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 01 18:40:51 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 01 19:37:29 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 02 22:43:57 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Aug 04 17:34:06 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Aug 06 00:34:27 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Aug 06 01:13:06 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 08 23:34:38 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 09 02:09:08 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 10 18:03:50 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 10 18:11:51 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 10 18:13:18 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 10 20:54:53 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 10 21:39:52 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 10 23:08:48 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 12 01:32:44 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 12 14:38:04 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 12 21:17:30 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 12 22:15:26 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 12 22:59:16 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 12 23:08:43 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 12 23:40:58 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Aug 13 16:40:58 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Aug 13 17:03:10 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Aug 13 17:54:37 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 15 01:11:50 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 15 01:21:59 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 15 18:22:01 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 15 18:24:11 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 18:38:23 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 21:24:16 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:10:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:10:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:16:16 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:19:00 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:24:53 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:24:55 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:38:05 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:38:13 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:40:38 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:41:22 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:45:25 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 22:45:41 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:00:43 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:00:52 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:03:59 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:04:06 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:06:56 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:14:39 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:15:01 2021]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:15:27 2021]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:21:21 2021]00011:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:25:05 2021]00012:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:28:29 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:31:01 2021]00013:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:37:48 2021]00014:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:41:04 2021]00015:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:41:06 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:46:50 2021]00016:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:49:22 2021]00017:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:50:24 2021]00018:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:51:38 2021]00019:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:52:45 2021]00020:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:56:21 2021]00021:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Aug 16 23:57:21 2021]00022:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 00:00:39 2021]00023:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 00:11:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 00:19:03 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 00:23:55 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 00:25:23 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 00:26:20 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 00:26:26 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 00:47:56 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 17:18:41 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 17:20:03 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 17:26:55 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Aug 17 21:56:39 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Aug 18 00:40:37 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Aug 18 23:30:46 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 19 01:27:41 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 19 19:35:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 19 21:08:13 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 22 09:33:11 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 22 12:36:11 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Aug 22 23:51:57 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 26 00:16:01 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 26 13:40:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 26 13:42:10 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 26 13:49:28 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 26 13:49:28 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 26 13:52:31 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Aug 26 13:53:01 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 28 16:52:22 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Aug 28 17:41:43 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 00:47:38 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 01:02:29 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 01:33:51 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 02:00:42 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 02:05:40 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 02:07:36 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 02:08:54 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 02:11:42 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Sep 02 18:28:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 03 00:04:20 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 03 00:18:08 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 03 00:39:38 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 03 14:43:25 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 03 15:04:02 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 03 15:05:52 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 04 16:46:20 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 04 16:47:45 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 04 18:54:08 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 04 18:54:11 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 05 02:01:41 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 05 02:03:53 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 07 00:25:05 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 10 16:56:01 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Sep 10 22:24:49 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 11 15:04:04 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 11 15:11:13 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 11 17:30:02 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Sep 11 17:47:03 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 12 18:05:25 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Sep 12 18:07:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 20 12:25:40 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 20 12:29:28 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 20 12:31:23 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 20 12:32:29 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 20 12:33:14 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 20 12:34:04 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 20 12:56:31 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 20 13:09:46 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 21 00:20:40 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 21 00:37:23 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 21 00:38:21 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 21 00:38:48 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Sep 21 00:43:00 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 27 23:33:27 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Sep 27 23:36:03 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 11 22:07:28 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 12 01:00:24 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 19 21:44:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 19 21:44:52 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 19 21:45:54 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 19:33:26 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 19:38:00 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 19:39:17 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 19:41:16 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 19:41:41 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 20:28:02 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 20:34:12 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 20:42:45 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 20:43:13 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 20 20:58:42 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 16:30:43 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 20:11:46 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 20:12:11 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 20:40:10 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 20:57:42 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 21:00:38 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 21:01:29 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 21:02:37 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 21:07:00 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 21:40:20 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 21:49:33 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 21 21:51:33 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 22 19:14:41 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 22 20:37:52 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 22 20:54:24 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 22 20:54:53 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 22 20:56:45 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 22 21:11:44 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 23 23:35:50 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 24 00:02:40 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 24 00:07:15 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 24 01:21:23 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 24 02:03:43 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:41:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:42:59 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:47:03 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:47:40 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:52:25 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:53:06 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:56:00 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:57:30 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:58:03 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 21:58:36 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 22:01:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 22:08:01 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 22:11:26 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 22:12:01 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 22:29:39 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 22:30:26 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 22:30:54 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 23:12:06 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 23:12:57 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 23:19:20 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 23:20:00 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 23:25:33 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 23:27:56 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 23:31:19 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 31 23:44:15 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 01 13:41:34 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 01 16:11:21 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 01 16:32:12 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 01 16:32:30 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 07 17:09:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 07 17:10:02 2021]00001:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Sun Nov 07 17:17:14 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 07 17:19:50 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 07 17:22:49 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 07 17:23:11 2021]00002:ResourceManager::CreateTexture(): unable to load "grey_50_n.dds" (not found)
+
+[Sun Nov 14 18:32:10 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 18:35:34 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 18:42:32 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 18:46:04 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 18:48:44 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 19:13:54 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 19:14:22 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 19:18:45 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 19:27:27 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 22:22:17 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 23:09:01 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 23:10:01 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 23:22:29 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 23:23:28 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 23:29:41 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 23:34:18 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 23:35:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Nov 14 23:36:54 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:10:45 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:11:43 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:13:03 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:32:14 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:33:12 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:34:10 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:35:19 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:41:07 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:46:02 2021]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:47:00 2021]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:47:50 2021]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:48:47 2021]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:50:34 2021]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:51:50 2021]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:55:58 2021]00011:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:57:20 2021]00012:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 00:58:19 2021]00013:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:05:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:06:13 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:08:04 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:09:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:10:06 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:11:05 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:12:18 2021]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:18:49 2021]00000:ResourceManager::CreateTexture(): unable to load "i_Chrome01_e.dds" (not found)
+
+[Mon Nov 15 01:18:58 2021]00001:ResourceManager::CreateTexture(): unable to load "i_Chrome01_e.dds" (not found)
+
+[Mon Nov 15 01:20:50 2021]00002:ResourceManager::CreateTexture(): unable to load "i_Chrome01_e.dds" (not found)
+
+[Mon Nov 15 01:27:21 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:28:24 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:30:55 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:44:51 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:45:38 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:48:43 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 01:49:34 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 13:44:57 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 13:53:06 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 13:54:28 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 14:03:34 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 14:24:24 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 14:26:14 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 15:15:28 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 15:22:04 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 15:23:18 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 16:48:21 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 16:49:06 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 16:52:36 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 16:54:02 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 16:54:56 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 16:56:58 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:03:18 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:12:46 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:16:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:16:38 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:19:11 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:21:13 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:25:10 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:27:27 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:29:14 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:37:59 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:40:40 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 17:55:57 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 18:00:32 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 18:01:56 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 18:08:43 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 18:44:19 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 19:16:00 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 19:29:38 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 19:35:59 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 19:48:29 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 19:51:20 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 19:52:38 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 19:53:24 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 20:11:26 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 20:16:47 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 20:24:01 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 20:41:37 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 20:42:48 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 21:02:31 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 21:10:33 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 15 21:15:46 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 01:08:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 01:10:16 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 14:20:29 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 14:32:34 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 14:34:14 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 14:40:29 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 15:31:35 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 15:32:12 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 15:33:07 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 15:33:40 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 15:34:15 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 16:39:52 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 16:53:50 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 21:00:08 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 21:32:43 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 21:35:58 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 21:38:45 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:07:42 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:11:13 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:12:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:13:10 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:15:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:21:40 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:24:04 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:24:43 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:26:52 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:28:20 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Nov 16 23:29:01 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 13:57:32 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 14:01:52 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 14:03:50 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 14:13:23 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 20:03:25 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 20:10:10 2021]00001:ResourceManager::CreateTexture(): unable to load "11835_c.dds" (not found)
+
+[Thu Nov 18 20:10:10 2021]00002:ResourceManager::CreateTexture(): unable to load "11835_n.dds" (not found)
+
+[Thu Nov 18 20:38:19 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 20:56:31 2021]00004:ResourceManager::CreateTexture(): unable to load "11835_c.dds" (not found)
+
+[Thu Nov 18 20:56:31 2021]00005:ResourceManager::CreateTexture(): unable to load "11835_n.dds" (not found)
+
+[Thu Nov 18 20:57:49 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 21:22:04 2021]00001:ResourceManager::CreateTexture(): unable to load "11835_c.dds" (not found)
+
+[Thu Nov 18 21:22:04 2021]00002:ResourceManager::CreateTexture(): unable to load "11835_n.dds" (not found)
+
+[Thu Nov 18 22:04:20 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 22:05:12 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 18 22:10:51 2021]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 18:41:22 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 18:42:09 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 18:44:36 2021]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 19:45:57 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 19:50:41 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 19:54:42 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:00:27 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:01:37 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:06:31 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:10:07 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:15:47 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:17:19 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:18:11 2021]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:22:08 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:24:12 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:25:36 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:29:06 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:31:30 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:35:21 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:37:26 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 19 20:39:55 2021]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 00:43:43 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 00:47:59 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 00:48:49 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 00:50:18 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 01:00:09 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 01:00:19 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 01:00:26 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 01:00:47 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 12:55:56 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 12:56:12 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 13:00:12 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 13:00:41 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 13:01:16 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 13:28:55 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 13:35:42 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 13:40:58 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 14:12:01 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 14:24:42 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 14:51:27 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 14:57:13 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 15:00:28 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 15:01:14 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 15:17:30 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:08:36 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:10:01 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:16:06 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:19:32 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:19:44 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:21:59 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:22:40 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:24:18 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:25:01 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 16:25:13 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:01:09 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:07:58 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:12:24 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:14:27 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:16:07 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:17:55 2023]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:18:13 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:20:13 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:20:20 2023]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:42:35 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:43:01 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 17:44:46 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 18:19:49 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 18:29:59 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 18:42:31 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 18:53:50 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:08:29 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:08:52 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:12:00 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:12:07 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:15:13 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:15:22 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:26:50 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:31:44 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:34:35 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:43:54 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 19:48:51 2023]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:29:50 2023]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:45:44 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:51:16 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:53:24 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:56:43 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:57:08 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:57:25 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:59:25 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 20:59:46 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:03:57 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:04:18 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:14:08 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:14:29 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:18:53 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:18:58 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:24:07 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:24:23 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:26:22 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:26:41 2023]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:29:05 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:29:10 2023]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:37:25 2023]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:37:31 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:44:05 2023]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 21:44:09 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 12 22:00:49 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 11:26:32 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 11:26:56 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 11:31:04 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 11:31:09 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 11:34:31 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 11:35:35 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 13:43:52 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 13:43:55 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 13:48:07 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 13:48:12 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 13:54:57 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 13:55:02 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 13:58:59 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 13:59:04 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 14:14:35 2023]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 14:14:47 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 14:18:52 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 14:18:55 2023]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 14:21:42 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 14 14:22:35 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 18 23:41:15 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 12:09:40 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 12:21:00 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 12:27:20 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 12:32:23 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 12:36:03 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 12:50:26 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 13:04:13 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 14:57:36 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 14:58:57 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 15:02:15 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 15:03:09 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 15:11:17 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 16:15:47 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 16:16:52 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 16:21:17 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 16:44:14 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 16:45:14 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 16:50:58 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:17:34 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:18:19 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:19:12 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:21:43 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:25:01 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:25:54 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:49:17 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:49:58 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:50:51 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:54:52 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:56:00 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 17:57:49 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 18:08:46 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 18:09:37 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 18:10:06 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 18:10:29 2023]00001:ResourceManager::CreateTexture(): unable to load "GOLHE0003.DDS" (not found)
+
+[Thu Oct 19 18:14:38 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 19:05:05 2023]00003:ResourceManager::CreateTexture(): unable to load "GOLHE0003.DDS" (not found)
+
+[Thu Oct 19 19:19:12 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 20:15:43 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 20:16:42 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 20:16:57 2023]00001:ResourceManager::CreateTexture(): unable to load "GOLFT0702.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00002:ResourceManager::CreateTexture(): unable to load "GOLFT0701.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00003:ResourceManager::CreateTexture(): unable to load "GOLLG0703.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00004:ResourceManager::CreateTexture(): unable to load "GOLLG0702.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00005:ResourceManager::CreateTexture(): unable to load "GOLUA0701.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00006:ResourceManager::CreateTexture(): unable to load "GOLCH0701.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00007:ResourceManager::CreateTexture(): unable to load "GOLHN0702.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00008:ResourceManager::CreateTexture(): unable to load "GOLHN0701.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00009:ResourceManager::CreateTexture(): unable to load "GOLLG0701.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00010:ResourceManager::CreateTexture(): unable to load "GOLFA0701.BMP" (not found)
+
+[Thu Oct 19 20:16:57 2023]00011:ResourceManager::CreateTexture(): unable to load "GOLHE0701.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00012:ResourceManager::CreateTexture(): unable to load "GOLFT0802.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00013:ResourceManager::CreateTexture(): unable to load "GOLFT0801.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00014:ResourceManager::CreateTexture(): unable to load "GOLLG0803.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00015:ResourceManager::CreateTexture(): unable to load "GOLLG0802.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00016:ResourceManager::CreateTexture(): unable to load "GOLUA0801.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00017:ResourceManager::CreateTexture(): unable to load "GOLCH0801.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00018:ResourceManager::CreateTexture(): unable to load "GOLHN0802.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00019:ResourceManager::CreateTexture(): unable to load "GOLHN0801.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00020:ResourceManager::CreateTexture(): unable to load "GOLLG0801.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00021:ResourceManager::CreateTexture(): unable to load "GOLFA0801.BMP" (not found)
+
+[Thu Oct 19 20:17:00 2023]00022:ResourceManager::CreateTexture(): unable to load "GOLHE0801.BMP" (not found)
+
+[Thu Oct 19 20:29:29 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 20:30:21 2023]00001:ResourceManager::CreateTexture(): unable to load "GOLFT0802.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00002:ResourceManager::CreateTexture(): unable to load "GOLFT0801.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00003:ResourceManager::CreateTexture(): unable to load "GOLLG0803.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00004:ResourceManager::CreateTexture(): unable to load "GOLLG0802.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00005:ResourceManager::CreateTexture(): unable to load "GOLUA0801.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00006:ResourceManager::CreateTexture(): unable to load "GOLCH0801.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00007:ResourceManager::CreateTexture(): unable to load "GOLHN0802.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00008:ResourceManager::CreateTexture(): unable to load "GOLHN0801.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00009:ResourceManager::CreateTexture(): unable to load "GOLLG0801.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00010:ResourceManager::CreateTexture(): unable to load "GOLFA0801.BMP" (not found)
+
+[Thu Oct 19 20:30:21 2023]00011:ResourceManager::CreateTexture(): unable to load "GOLHE0801.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00012:ResourceManager::CreateTexture(): unable to load "GOLFT0702.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00013:ResourceManager::CreateTexture(): unable to load "GOLFT0701.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00014:ResourceManager::CreateTexture(): unable to load "GOLLG0703.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00015:ResourceManager::CreateTexture(): unable to load "GOLLG0702.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00016:ResourceManager::CreateTexture(): unable to load "GOLUA0701.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00017:ResourceManager::CreateTexture(): unable to load "GOLCH0701.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00018:ResourceManager::CreateTexture(): unable to load "GOLHN0702.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00019:ResourceManager::CreateTexture(): unable to load "GOLHN0701.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00020:ResourceManager::CreateTexture(): unable to load "GOLLG0701.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00021:ResourceManager::CreateTexture(): unable to load "GOLFA0701.BMP" (not found)
+
+[Thu Oct 19 20:30:23 2023]00022:ResourceManager::CreateTexture(): unable to load "GOLHE0701.BMP" (not found)
+
+[Thu Oct 19 21:00:17 2023]00023:ResourceManager::CreateTexture(): unable to load "GOLHE0003.DDS" (not found)
+
+[Thu Oct 19 21:06:57 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 21:21:25 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Oct 19 23:33:19 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 11:58:50 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 12:19:51 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 12:31:10 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 12:31:40 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 12:32:20 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 12:39:05 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 12:39:30 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 13:56:05 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 14:16:00 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Oct 20 14:26:54 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 12:50:24 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 13:31:40 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 13:36:46 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 14:08:02 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 14:19:49 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 14:34:41 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 14:40:44 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 14:40:49 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 15:09:59 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 15:19:37 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 15:29:20 2023]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 15:58:56 2023]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 16:12:49 2023]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 16:15:28 2023]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 16:19:45 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 16:22:48 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 16:25:58 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 16:29:47 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 16:54:30 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 17:02:47 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 17:04:33 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 17:12:33 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 17:12:38 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 17:15:14 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 20:08:05 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 23:50:41 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 23:56:34 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Oct 21 23:59:22 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 00:32:37 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 00:35:19 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 00:36:29 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 00:38:17 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 00:40:05 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 00:55:06 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 00:55:22 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 01:09:39 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 01:09:54 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 12:36:52 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 12:37:29 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 12:37:46 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 12:43:51 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 12:43:56 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 22:28:20 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 22:29:29 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 22:46:19 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 22:46:21 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 23:38:40 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 22 23:39:35 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 10:29:50 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 10:58:01 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 11:23:32 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 11:27:53 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 12:30:44 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 12:38:48 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 12:46:55 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 12:47:43 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 12:49:09 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 12:51:28 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 12:58:37 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 12:59:12 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:00:36 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:01:58 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:03:37 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:07:59 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:12:58 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:15:51 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:29:15 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:34:06 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:35:53 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:38:04 2023]00007:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:43:28 2023]00008:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:47:32 2023]00009:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:49:16 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 13:53:49 2023]00010:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 14:00:15 2023]00011:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 14:03:36 2023]00012:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 14:07:36 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 14:09:02 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 14:12:25 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 14:12:29 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 14:13:18 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 14:40:37 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 15:01:23 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 15:11:58 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 15:14:13 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 15:16:53 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 15:17:38 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 15:20:31 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 17:05:51 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 17:06:44 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 17:07:33 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 18:39:03 2023]00005:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 18:39:44 2023]00006:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 19:49:16 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 19:57:59 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Oct 24 20:00:23 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 25 12:11:03 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 25 12:20:17 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 25 12:21:21 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 25 13:27:35 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 25 13:28:37 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 25 22:33:18 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Oct 25 22:36:25 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 12:08:51 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 13:35:51 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 13:36:45 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 13:36:56 2023]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 13:40:46 2023]00003:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 13:41:16 2023]00004:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 14:11:14 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 14:11:37 2023]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 14:17:02 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Oct 29 14:20:26 2023]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jan 19 21:15:26 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jan 19 21:24:55 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jan 19 21:59:12 2024]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jan 19 21:59:49 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jan 19 22:02:52 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Jan 19 23:05:11 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jan 20 11:51:24 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Jan 20 14:56:35 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jan 24 17:23:36 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Jan 24 23:11:40 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jan 25 21:08:25 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Jan 25 23:29:49 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 04 16:27:57 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 04 16:33:11 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 04 16:34:07 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 04 20:39:03 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Feb 05 20:10:04 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Feb 05 21:39:48 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Feb 05 23:43:56 2024]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 06 19:18:34 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 06 20:16:22 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 06 20:30:23 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 06 23:22:22 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 06 23:35:36 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 06 23:41:24 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 15:37:02 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 15:51:50 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 16:23:09 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 16:26:09 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 16:59:37 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 16:59:39 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 17:57:33 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 17:58:54 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 23:38:10 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 07 23:38:12 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Feb 10 19:22:34 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Feb 10 19:24:04 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Feb 10 22:21:16 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sat Feb 10 22:22:08 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 10:32:56 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 10:33:36 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 10:35:12 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 11:36:41 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 11:42:47 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 15:19:05 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 15:19:51 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 17:25:13 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Feb 14 17:25:16 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 18 12:17:40 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 18 12:18:32 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 18 12:19:20 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 18 12:19:37 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 18 14:58:27 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Sun Feb 18 14:58:29 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 20 17:44:14 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 20 17:44:19 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 20 21:02:16 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Tue Feb 20 21:02:21 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Feb 22 18:48:40 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Feb 22 18:48:48 2024]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Feb 22 21:06:16 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Feb 22 21:06:20 2024]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 12:27:43 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 18:20:51 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 18:53:38 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 18:55:40 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 19:16:08 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 20:32:09 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 20:54:33 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 20:59:08 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 21:02:41 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 21:15:23 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 21:19:16 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 21:23:35 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 22:02:19 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Oct 19 23:11:31 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 16 16:10:38 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 16 16:19:52 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 16 16:21:49 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Mon Nov 16 16:25:42 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Nov 18 23:45:27 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Wed Nov 18 23:51:16 2026]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 00:00:42 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 00:07:40 2026]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 00:13:39 2026]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 00:15:13 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 00:20:16 2026]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 00:34:46 2026]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 00:49:20 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 00:51:01 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 21:32:49 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 21:33:24 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 22:04:24 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 22:05:37 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 22:29:28 2026]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 22:29:45 2026]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 22:46:44 2026]00002:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 22:50:17 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Thu Nov 19 22:52:19 2026]00001:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 20 01:26:45 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 20 01:28:08 2026]00000:ResourceManager::CreateTexture(): unable to load "st_cmt_card.dds" (not found)
+
+[Fri Nov 20 16:49:22 2026]00000:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Fri Nov 20 16:49:59 2026]00001:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Fri Nov 20 16:50:02 2026]00002:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Fri Nov 20 16:50:20 2026]00003:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Fri Nov 20 16:50:25 2026]00004:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Fri Nov 20 16:51:27 2026]00005:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Fri Nov 20 16:51:35 2026]00006:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Fri Nov 20 16:53:22 2026]00007:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Fri Nov 20 16:53:27 2026]00008:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Sat Nov 21 22:40:38 2026]00000:ResourceManager::CreateTexture(): unable to load "WOLLG0403.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00001:ResourceManager::CreateTexture(): unable to load "WOLFT0402.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00002:ResourceManager::CreateTexture(): unable to load "WOLFT0401.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00003:ResourceManager::CreateTexture(): unable to load "WOLLG0402.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00004:ResourceManager::CreateTexture(): unable to load "WOLLG0401.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00005:ResourceManager::CreateTexture(): unable to load "WOLHE0402.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00006:ResourceManager::CreateTexture(): unable to load "WOLHE0404.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00007:ResourceManager::CreateTexture(): unable to load "WOLHE0403.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00008:ResourceManager::CreateTexture(): unable to load "WOLHE0408.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00009:ResourceManager::CreateTexture(): unable to load "WOLHE0406.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00010:ResourceManager::CreateTexture(): unable to load "WOLHE0401.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00011:ResourceManager::CreateTexture(): unable to load "WOLHE0407.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00012:ResourceManager::CreateTexture(): unable to load "WOLCH0401.BMP" (not found)
+
+[Sat Nov 21 22:40:38 2026]00013:ResourceManager::CreateTexture(): unable to load "WOLHE0405.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00014:ResourceManager::CreateTexture(): unable to load "WOLLG0503.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00015:ResourceManager::CreateTexture(): unable to load "WOLFT0502.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00016:ResourceManager::CreateTexture(): unable to load "WOLFT0501.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00017:ResourceManager::CreateTexture(): unable to load "WOLLG0502.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00018:ResourceManager::CreateTexture(): unable to load "WOLLG0501.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00019:ResourceManager::CreateTexture(): unable to load "WOLHE0502.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00020:ResourceManager::CreateTexture(): unable to load "WOLHE0504.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00021:ResourceManager::CreateTexture(): unable to load "WOLHE0503.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00022:ResourceManager::CreateTexture(): unable to load "WOLHE0508.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00023:ResourceManager::CreateTexture(): unable to load "WOLHE0506.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00024:ResourceManager::CreateTexture(): unable to load "WOLHE0501.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00025:ResourceManager::CreateTexture(): unable to load "WOLHE0507.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00026:ResourceManager::CreateTexture(): unable to load "WOLCH0501.BMP" (not found)
+
+[Sat Nov 21 22:40:45 2026]00027:ResourceManager::CreateTexture(): unable to load "WOLHE0505.BMP" (not found)
+
+[Sun Nov 22 09:55:22 2026]00000:ResourceManager::CreateTexture(): unable to load "fire2.dd" (not found)
+
+[Sun Nov 22 09:55:22 2026]00001:ResourceManager::CreateTexture(): unable to load "fire3.dd" (not found)
+
+[Sun Nov 22 09:55:22 2026]00002:ResourceManager::CreateTexture(): unable to load "fire4.dd" (not found)
+
+[Sun Nov 22 10:01:49 2026]00003:ResourceManager::CreateTexture(): unable to load "fire2.dd" (not found)
+
+[Sun Nov 22 10:01:49 2026]00004:ResourceManager::CreateTexture(): unable to load "fire3.dd" (not found)
+
+[Sun Nov 22 10:01:49 2026]00005:ResourceManager::CreateTexture(): unable to load "fire4.dd" (not found)
+
+[Sun Nov 22 10:03:47 2026]00006:ResourceManager::CreateTexture(): unable to load "fire2.dd" (not found)
+
+[Sun Nov 22 10:03:47 2026]00007:ResourceManager::CreateTexture(): unable to load "fire3.dd" (not found)
+
+[Sun Nov 22 10:03:47 2026]00008:ResourceManager::CreateTexture(): unable to load "fire4.dd" (not found)
+
+[Sun Nov 22 22:34:25 2026]00000:ResourceManager::CreateTexture(): unable to load "grid_standard.dds" (not found)
+
+[Sun Nov 22 22:34:26 2026]00001:ResourceManager::CreateTexture(): unable to load "Di_lv_mtn_rock.dds" (not found)
+
+[Sun Nov 22 22:34:26 2026]00002:ResourceManager::CreateTexture(): unable to load "HP_Entrance_ov_tile.dds" (not found)
+
+[Sun Nov 22 22:34:26 2026]00003:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_c03.dds" (not found)
+
+[Sun Nov 22 22:34:26 2026]00004:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_face_n01.dds" (not found)
+
+[Sun Nov 22 22:34:26 2026]00005:ResourceManager::CreateTexture(): unable to load "ew_lantern2_japn_grdn_c.dds" (not found)
+
+[Sun Nov 22 22:34:26 2026]00006:ResourceManager::CreateTexture(): unable to load "ew_ped2_magc_stone_n2.dds" (not found)
+
+[Sun Nov 22 22:34:26 2026]00007:ResourceManager::CreateTexture(): unable to load "ew_weapons_metal_light_C.dds" (not found)
+
+[Sun Nov 22 22:34:26 2026]00008:ResourceManager::CreateTexture(): unable to load "Di_fp_ext_window_grid_10n.dds" (not found)
+

@@ -1,0 +1,120 @@
+<?xml version = "1.0"?>
+<XML ID = "EQInterfaceDefinitionLanguage">
+	<Schema xmlns = "EverQuestData" xmlns:dt = "EverQuestDataTypes"/>
+
+	<!-- Age of Turmoil proximity voice window. Created by the DLL (AoTVoice.cpp). -->
+
+	<Label item="AOTV_StatusLabel">
+		<ScreenID>AOTV_StatusLabel</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>6</LeftAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>96</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<Text>Hold Push-to-Talk to speak</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>0</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>false</AlignRight>
+	</Label>
+
+	<Button item="AOTV_ModeButton">
+		<ScreenID>AOTV_ModeButton</ScreenID>
+		<RelativePosition>true</RelativePosition>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Click to switch between Whisper, Talk and Shout. Each carries your voice a different distance.</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<Text>Mode: Talk</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_SmallNormal</Template>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>92</LeftAnchorOffset>
+		<TopAnchorOffset>2</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>20</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<LeftAnchorToLeft>false</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+	</Button>
+
+	<Listbox item="AOTV_SpeakerList">
+		<ScreenID>AOTV_SpeakerList</ScreenID>
+		<DrawTemplate>WDT_Inner</DrawTemplate>
+		<TooltipReference>Players you are hearing. Right-click a name to mute or unmute.</TooltipReference>
+		<AutoStretch>true</AutoStretch>
+		<LeftAnchorOffset>4</LeftAnchorOffset>
+		<TopAnchorOffset>22</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<BottomAnchorOffset>4</BottomAnchorOffset>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorToTop>false</BottomAnchorToTop>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Style_Border>true</Style_Border>
+		<Style_VScroll>true</Style_VScroll>
+		<Columns>
+			<Width>14</Width>
+			<Heading></Heading>
+		</Columns>
+		<Columns>
+			<Width>120</Width>
+			<Heading>Name</Heading>
+		</Columns>
+		<Columns>
+			<Width>40</Width>
+			<Heading>Dist</Heading>
+		</Columns>
+		<Columns>
+			<Width>70</Width>
+			<Heading>Status</Heading>
+		</Columns>
+	</Listbox>
+
+	<Screen item="AoTVoiceWnd">
+		<ScreenID>AoTVoiceWnd</ScreenID>
+		<RelativePosition>false</RelativePosition>
+		<Location>
+			<X>200</X>
+			<Y>80</Y>
+		</Location>
+		<Size>
+			<CX>270</CX>
+			<CY>180</CY>
+		</Size>
+		<Style_VScroll>false</Style_VScroll>
+		<Style_HScroll>false</Style_HScroll>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Age of Turmoil proximity voice.</TooltipReference>
+		<DrawTemplate>WDT_Rounded</DrawTemplate>
+		<Style_Titlebar>true</Style_Titlebar>
+		<Style_Closebox>true</Style_Closebox>
+		<Style_Minimizebox>true</Style_Minimizebox>
+		<Style_Border>true</Style_Border>
+		<Style_Sizable>true</Style_Sizable>
+		<Text>Voice</Text>
+		<Pieces>AOTV_StatusLabel</Pieces>
+		<Pieces>AOTV_ModeButton</Pieces>
+		<Pieces>AOTV_SpeakerList</Pieces>
+	</Screen>
+</XML>

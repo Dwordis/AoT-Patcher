@@ -1,0 +1,16 @@
+15
+gob,gob_chr
+gem,elfghost_chr
+gef,elfghost_chr
+edm,elfrobe_chr
+edf,elfrobe_chr
+orc,gfaydark_chr
+ghu,commons_chr
+bet,kithicor_chr
+all,guktop_chr
+spi,fearplane_chr
+sna,butcher_chr
+qcm,qeynos_chr
+qcf,qeynos_chr
+zom,innothule_chr
+sph,rathemtn_chr

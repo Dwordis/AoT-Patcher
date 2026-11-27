@@ -1,0 +1,92 @@
+# Age of Turmoil patch manifest
+# ------------------------------------------------------------------
+# One file per line: the path RELATIVE to the EverQuest folder.
+# By default the file is copied from the reference client (D:\AoT).
+# To pull it from somewhere else, add "= <full source path>".
+#
+# After editing this file, run:  .\sync-patch-files.ps1
+# Lines starting with # are comments.
+# ------------------------------------------------------------------
+
+# --- Client data files (exported from the server DB by export_client_files) ---
+spells_us.txt              = D:\eqemuspire\export\spells_us.txt
+dbstr_us.txt               = D:\eqemuspire\export\dbstr_us.txt
+BaseData.txt               = D:\eqemuspire\export\BaseData.txt
+SkillCaps.txt              = D:\eqemuspire\export\SkillCaps.txt
+Resources\spells_us.txt    = D:\eqemuspire\export\spells_us.txt
+Resources\dbstr_us.txt     = D:\eqemuspire\export\dbstr_us.txt
+Resources\BaseData.txt     = D:\eqemuspire\export\BaseData.txt
+Resources\skillcaps.txt    = D:\eqemuspire\export\SkillCaps.txt
+
+# --- Login / client config ---
+eqhost.txt
+
+# --- Custom DLL (voice chat etc., built from D:\Customdll) ---
+dinput8.dll
+
+# --- UI ---
+uifiles\default\EQUI.xml
+uifiles\default\EQUI_AoTVoiceWnd.xml
+
+# --- Race / texture tables ---
+racedata.txt
+texture.txt
+
+# --- Nexus hub zone ---
+nexus.s3d
+nexus.xmi
+nexus_chr.s3d
+nexus_obj.s3d
+nexus_sndbnk.eff
+nexus_sounds.eff
+
+# --- Ruj hills zone ---
+rujhills.eqg
+rujhills.emt
+rujhills.xmi
+rujhills_chr.txt
+rujhills_EnvironmentEmitters.txt
+sounds\rujgypsy_lp.wav
+
+# --- Modified zone geometry / objects ---
+innothule.s3d
+lavastorm_obj.s3d
+
+# --- Custom models ---
+elfghost_chr.s3d
+elfrobe_chr.s3d
+gob_chr.s3d
+i17_chr.s3d
+wol_chr.s3d
+
+# --- Zone character files (custom NPC models added) ---
+eastkarana_chr.s3d
+eastkarana_chr.txt
+ecommons_chr.s3d
+everfrost_chr.s3d
+feerrott_chr.s3d
+firiona_chr.s3d
+freporte_chr.s3d
+freportw_chr.s3d
+gfaydark_chr.s3d
+growthplane_chr.s3d
+halas_chr.s3d
+highpass_chr.s3d
+highpasshold_chr.s3d
+kithicor_chr.s3d
+lfaydark_chr.s3d
+misty_chr.s3d
+nektulos_chr.s3d
+northkarana_chr.s3d
+northkarana_chr.txt
+nro_chr.s3d
+paw_chr.s3d
+permafrost_chr.s3d
+qey2hh1_chr.s3d
+qey2hh1_chr.txt
+qeytoqrg_chr.s3d
+qrg_chr.s3d
+rivervale_chr.s3d
+southkarana_chr.s3d
+sro_chr.s3d
+warrens_chr.s3d
