@@ -18,6 +18,9 @@ Resources\dbstr_us.txt     = D:\eqemuspire\export\dbstr_us.txt
 Resources\BaseData.txt     = D:\eqemuspire\export\BaseData.txt
 Resources\skillcaps.txt    = D:\eqemuspire\export\SkillCaps.txt
 
+# --- Patcher splash image (shown by AoTPatcher.exe; source art in assets\) ---
+eqemupatcher.png           = D:\AoT-Patcher\assets\eqemupatcher.png
+
 # --- Login / client config ---
 eqhost.txt
 
