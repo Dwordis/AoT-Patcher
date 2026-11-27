@@ -119,6 +119,7 @@ namespace EQEmu_Patcher
             buildClientVersions();
             IniLibrary.Load();
             detectClientVersion();
+            ApplyCustomSplash(); // show the server's splash immediately, before any network calls
             isAutoPlay = (IniLibrary.instance.AutoPlay.ToLower() == "true");
             isAutoPatch = (IniLibrary.instance.AutoPatch.ToLower() == "true");
             chkAutoPlay.Checked = isAutoPlay;
@@ -268,12 +269,23 @@ namespace EQEmu_Patcher
                 if (isAutoPlay) PlayGame();
             }
             isLoading = false;
-            var path = System.IO.Path.GetDirectoryName(Application.ExecutablePath) + "\\eqemupatcher.png";
-            if (File.Exists(path))
-            {
-                splashLogo.Load(path);
-            }
             cts.Cancel();
+        }
+
+        // Use eqemupatcher.png from the EQ folder as the splash if present (lets the server change it via a patch).
+        // Read into memory so the file isn't locked and can be replaced by a later patch.
+        private void ApplyCustomSplash()
+        {
+            var path = System.IO.Path.GetDirectoryName(Application.ExecutablePath) + "\\eqemupatcher.png";
+            if (!File.Exists(path)) return;
+            try
+            {
+                splashLogo.Image = Image.FromStream(new MemoryStream(File.ReadAllBytes(path)));
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Failed to load {path}: {ex.Message}");
+            }
         }
 
         private void detectClientVersion()
