@@ -51,9 +51,18 @@ rujhills_chr.txt
 rujhills_EnvironmentEmitters.txt
 sounds\rujgypsy_lp.wav
 
+# --- The Hatchland (zone 501) ---
+hatchland.eqg
+hatchland.emt
+hatchland.xmi
+hatchland_chr.txt
+hatchland_EnvironmentEmitters.txt
+
 # --- Modified zone geometry / objects ---
 innothule.s3d
 lavastorm_obj.s3d
+everfrost.s3d
+everfrost_chr.txt
 
 # --- Custom models ---
 elfghost_chr.s3d

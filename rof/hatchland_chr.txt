@@ -1,0 +1,7 @@
+6
+yet,dreadlands_chr
+wyv,wyv_chr
+wur,westwastes_chr
+dra,westwastes_chr
+trk,templeveeshan_chr
+dr2,westwastes_chr
