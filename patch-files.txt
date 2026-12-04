@@ -70,6 +70,7 @@ elfrobe_chr.s3d
 gob_chr.s3d
 i17_chr.s3d
 wol_chr.s3d
+rlc_chr.s3d
 
 # --- Zone character files (custom NPC models added) ---
 eastkarana_chr.s3d

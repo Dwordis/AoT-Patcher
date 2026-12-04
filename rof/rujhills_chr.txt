@@ -1,4 +1,4 @@
-15
+16
 gob,gob_chr
 gem,elfghost_chr
 gef,elfghost_chr
@@ -14,3 +14,4 @@ qcm,qeynos_chr
 qcf,qeynos_chr
 zom,innothule_chr
 sph,rathemtn_chr
+rlc,rlc_chr
