@@ -35,6 +35,10 @@ uifiles\default\EQUI_AoTVoiceWnd.xml
 racedata.txt
 texture.txt
 
+# --- Globally loaded models (wasp for Wood Elf beastlord warders; wof/all/tig for illusions) ---
+GlobalLoad_chr.txt
+Resources\GlobalLoad_chr.txt
+
 # --- Nexus hub zone ---
 nexus.s3d
 nexus.xmi
